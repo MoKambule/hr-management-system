@@ -2,7 +2,7 @@
 
 ## For hr-management-system-qa
 
-Version 0.1 
+Version 1.1 
 Prepared by Mokgethwa Kambule 
 2026/12/14
 
@@ -11,8 +11,10 @@ Prepared by Mokgethwa Kambule
 
 ## Revision History
 
-Name |	Date |	Reason For Changes	| Version
-*****|*******|**********************|*********
+| Name | Date | Reason for Changes | Version |
+|------|------|-------------------|---------|
+| Your name | 15 December 2026 | Initial creation of Employee Management acceptance criteria | 1.0 |
+| Your name | 18 December 2026 | Updated and expanded references | 1.1 |
 
 ### 1. Introduction
 
@@ -34,13 +36,13 @@ This project focuses on four HRMS modules from the perspective of an HR administ
 
 Term   | Definition
 *******|***********
-RMS    | Human Resource Management System – software used to manage employee and HR activities.
-QA     | Quality Assurance – activities performed to help ensure software quality.
-SRS    | Software Requirements Specification – a document describing what a system is expected to do.
-RTM    | Requirements Traceability Matrix – a document linking requirements to tests and other project documents.
+RMS    | Human Resource Management System â€“ software used to manage employee and HR activities.
+QA     | Quality Assurance â€“ activities performed to help ensure software quality.
+SRS    | Software Requirements Specification â€“ a document describing what a system is expected to do.
+RTM    | Requirements Traceability Matrix â€“ a document linking requirements to tests and other project documents.
 
 
-RBAC   | Role-Based Access Control – permissions assigned according to a user's role
+RBAC   | Role-Based Access Control â€“ permissions assigned according to a user's role
 
 #### 1.4 References
 
