@@ -1,8 +1,8 @@
 ﻿# Acceptance Criteria: Employee Management
 
 **Module:** Employee Management (Horilla HRMS)
-**Stories covered:** US-001, US-002, US-003, US-004, US-021, US-022, US-023, US-024
-**Author:** Mo
+**Stories covered:** US-001, US-002, US-003, US-004, US-005, US-006, US-007, US-008
+**Author:** Mokgethwa Kambule
 **Date:** 15 December 2026
 **Status:** Draft
 
@@ -34,20 +34,11 @@
 - **When** the administrator attempts to save
 - **Then** the system does not create the record and indicates that First Name is required
 
-**Error message copy:** "[]"
 
 ### Scenario 6: Edge Case — Invalid photo
 - **Given** the administrator uploads a photo over 5 MB or in an unsupported format
 - **When** they attempt to save
-- **Then** []
-
-### Business Rules
-- [ ] First Name is required; all other fields are optional.
-- [ ] Photo must be JPG, PNG or SVG, maximum 5 MB.
-- [ ] A saved employee must be findable through the employee list search after a refresh.
-
-### Out of Scope
-- Editing, archiving, deleting, invitations, password reset, and non-administrator roles.
+- **Then** it stops them from saving
 
 ## US-002 — View employee profile
 
@@ -94,17 +85,15 @@
 ### Scenario 2: Alternative Success — Change a single field
 - **Given** the edit form is open
 - **When** the administrator changes one field only and saves
-- **Then** only that field changes and all other details stay the same **[To confirm]**
+- **Then** only that field changes and all other details stay the same
 
 ### Scenario 3: Error — Remove First Name and save
 - **Given** the edit form is open
 - **When** the administrator clears First Name and saves
-- **Then** [To confirm: the system blocks the save and indicates First Name is required, as on the creation form]
-
-**Error message copy:** "[To confirm]"
+- **Then** the system blocks the save and indicates First Name is required, as on the creation form
 
 ### Scenario 4: Permission / Role Boundary
-**Status: cannot be established from current notes.**
+**Status: cannot be established yet.**
 
 ---
 
@@ -138,7 +127,7 @@
 **Error message copy:** "fill in this field"
 
 ### Scenario 4: Permission / Role Boundary
-**Status: cannot be established 
+**Status: cannot be established**
 
 ---
 
@@ -169,7 +158,7 @@
 - **Then** no employees are listed
 
 ### Scenario 4: Permission / Role Boundary
-**Status: cannot be established***
+**Status: cannot be established**
 
 ## US-005 — Reset employee password
 
@@ -195,7 +184,7 @@
 - **Then** mail-server error appears
 
 ### Scenario 4: Permission / Role Boundary
-**Status: cannot be established***
+**Status: cannot be established**
 
 ## US-006 — Archive employee record
 
@@ -221,7 +210,7 @@
 - **Then** the system prevents archiving and tells the administrator to reassign roles first
 
 ### Scenario 4: Permission / Role Boundary
-**Status: cannot be established
+**Status: cannot be established**
 
 ## US-007 — Delete employee record
 
@@ -245,7 +234,7 @@
 - **Then** the delete cannot proceed and the record stays
 
 ### Scenario 4: Permission / Role Boundary
-**Status: cannot be established***
+**Status: cannot be established**
 
 ### Scenario 5: Edge Case — Data remaining after deletion
 - **Given** an employee has been deleted
@@ -276,4 +265,4 @@
 - **Then** the system shows a mail-server configuration error and no invitation is sent
 
 ### Scenario 3: Permission / Role Boundary
-**Status: cannot be established***
+**Status: cannot be established**
